@@ -36,7 +36,7 @@ const Header = () => {
       <header className="border-b stick">
         <nav className="flex items-center gap-8 w-[95%] m-auto h-12">
           <div className="font-medium text-lg">
-            <Link href={"/"}>dev.shopp</Link>
+            <Link href={"/"}>Shopp</Link>
           </div>
 
           <div className="md:hidden flex-1"></div>
